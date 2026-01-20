@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms</title>
+</head>
+<body>
+    <!-- Forms in html-->
+
+    <!--Special attributes for forms
+        method="GET"--default method and "POST"---in backend method
+        action=""
+        -->
+
+    <!-- type values
+        ------------
+           text
+           radio
+           tel
+           number
+           date
+           datetime
+           datetime-local
+           file
+           email
+           submit
+           -->
+    <h1 align="center">TELENGANA STATE ROAD TRANSPORT CORPORATION</h1>
+    <h1 align="center">GENERAL BUS PASS APPLICATION</h1>
+     <form action="./result.html" method="get">
+        <fieldset>
+        <legend>Appllicant details</legend>
+        <label for="name">Name<span style="color:red";>*</span>
+        &nbsp;&nbsp;&nbsp;&nbsp;
+    </label>
+        <input type="text" id="name" name="FirstName" maxlength="20">
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    
+        <label for="fatherName">Father's/Guardian's Name<span style="color: red;">*</span>
+        &nbsp;&nbsp;&nbsp;&nbsp;</label>
+        <input type="text" id="fatherName" name="FatherName">
+        <br>
+        <br>
+       <label for="date">Date of birth<span style="color:red">*</span>
+    &nbsp;&nbsp;&nbsp;&nbsp;
+     </label>
+        <input type="date" name="Date" id="date">
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
+        <label for="">Gender<span style="color:red">*</span></label>
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
+         <label for="female">Female:</label>
+        <input type="radio" id="female" name="gender" value="Female">
+        <label for="male">Male:</label>
+        <input type="radio" id="male" name="gender" value="Male">
+
+        <br>
+        <br>
+
+        <label for="">Age As on:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</label>
+        <input type="number" name="years" min="0" placeholder="years">Year(s)
+        <input type="number" name="Months" min="0" placeholder="months">Month(s)
+        <input type="number" name="Days"   min="0" placeholder="days">Day(s)
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
+        <label for="">Aadhar Number:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</label>
+        <input type="text" id="Aadhar" maxlength=12 minlength=12 name="AadharNo">
+
+        <br>
+        <br>
+
+         <label for="whatsapp">WhatsApp No<span style="color:red">*</span>
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</label>
+        <input type="tel" id="whatsapp" name="whatsapp">
+    
+       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <label for="email">E-mail Id<span style="color:red">*</span>
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</label>
+        <input type="email" id="email" name="email">
+        <br>
+        <br>
+        <label for="file">Photo<span style="color:red";>*</span>
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        </label>
+        <input type="file" id="file" name="file" accept=".pdf,.dox,.html,.py,.java">
+       <!-- 
+        .pdf
+        .dox
+        .py
+        .java
+     -->
+
+     </fieldset>
+     </form>
+
+</body>
+</html>
